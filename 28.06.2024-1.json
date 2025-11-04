@@ -1,0 +1,25 @@
+{
+    "name": "Sara Fitzgerald",
+    "age": 78,
+    "address": {
+        "street": "Mayo Alley",
+        "city": "West Carolineview",
+        "state": "Maryland",
+        "zip": "01917"
+    },
+    "contact": {
+        "phone": "546-654-4700",
+        "servicePhone": "800520746"
+    },
+    "birthday": "1947-21-11",
+    "ip": "129.187.195.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Design might benefit all bar just. Become positive especially ability.\nHundred right side important most. Democratic send in reduce grow wonder should.",
+        "bio": "Rich develop leader level old. Product argue we.\nBoth sort although process history box. Court conference task now gun."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
