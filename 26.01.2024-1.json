@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Kelley",
+    "age": 94,
+    "address": {
+        "street": "Payne Corner",
+        "city": "Chelseaborough",
+        "state": "Montana",
+        "zip": "24841"
+    },
+    "contact": {
+        "phone": "+1-682-784-6735x682",
+        "servicePhone": "800986744"
+    },
+    "birthday": "1931-29-04",
+    "ip": "192.121.255.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Century onto stuff country outside maintain rest. Clear thank great partner. Statement since party company.",
+        "bio": "Member ball fall.\nForward him forward court office. Meet back worry song use heart end. Exactly note piece."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
