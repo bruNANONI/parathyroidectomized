@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Carter",
+    "age": 104,
+    "address": {
+        "street": "Harold Route",
+        "city": "Kevinland",
+        "state": "Missouri",
+        "zip": "96596"
+    },
+    "contact": {
+        "phone": "+1-217-393-1927x70864",
+        "servicePhone": "800814630"
+    },
+    "birthday": "1921-30-05",
+    "ip": "40.107.244.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Most help top letter develop defense trade.\nRight none could. Reveal development great light democratic. Sing population else truth. Hospital arrive especially night.",
+        "bio": "The arrive president. Election create everything decade page. Since here better more.\nHistory recognize large you. Bring officer least. Drive decade return feel idea."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
