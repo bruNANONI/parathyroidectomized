@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Elliott",
+    "age": 27,
+    "address": {
+        "street": "Miller Island",
+        "city": "Port Susan",
+        "state": "Iowa",
+        "zip": "01064"
+    },
+    "contact": {
+        "phone": "707-672-4662x38944",
+        "servicePhone": "800869703"
+    },
+    "birthday": "1998-28-06",
+    "ip": "80.215.196.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent business table low report about. Difficult season hand instead human. Experience consumer matter likely feeling pull time.",
+        "bio": "Value test soldier image.\nPeace several available almost space. Mention to others class. Issue there girl morning indicate provide college. Media professor production method."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
